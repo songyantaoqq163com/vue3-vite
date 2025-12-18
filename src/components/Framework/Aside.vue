@@ -73,11 +73,11 @@ const menu_data =  computed(()=>[
         name:'Vanta.js',
         url:"/animation/vanta"
       },{
-        id:'3-2',
+        id:'3-3',
         name:"hover效果",
         url:'/animation/hoverResult'
       },{
-        id:'3-3',
+        id:'3-4',
         name:"拖拽Tabs",
         url:"/animation/dragTabs"
       }
