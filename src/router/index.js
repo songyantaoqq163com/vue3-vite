@@ -1,6 +1,9 @@
 // @ts-nocheck
 import {createRouter, createWebHashHistory} from "vue-router"
 
+import Nprogress from 'nprogress'
+import 'nprogress/nprogress.css'
+
 const routes = [
     {path: '/', redirect: '/home'},
     {
@@ -64,4 +67,18 @@ const router = createRouter({
     history: createWebHashHistory(),
     routes,
 })
+
+Nprogress.configure({
+    showSpinner:false
+})
+router.beforeEach((to,from,next)=>{
+    if(to.path!==from.path){
+        Nprogress.start()
+    }
+    next();
+})
+router.afterEach(()=>{
+    Nprogress.done()
+})
+
 export default router
