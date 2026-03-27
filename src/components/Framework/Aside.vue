@@ -132,77 +132,14 @@ function handleSelect(row){
 
 <style scoped>
 .menu_top {
-  height: 56px;
-  line-height: 56px;
+  height: 40px;
+  line-height: 40px;
   text-align: center;
-  background: linear-gradient(135deg, #001529 0%, #1890ff 100%);
+  background:linear-gradient(to right, #080808 0%, #59a7f5 100%);
   color: #fff;
-  font-weight: 600;
-  font-size: 16px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
-
 .menu_left {
-  height: calc(100vh - 56px);
-  background-color: #001529;
-  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  height: calc(100vh - 40px);
+  /* background: #080808; */
 }
-
-/* 菜单样式覆盖 */
-.menu_left :deep(.el-menu) {
-  border-right: none;
-  background-color: #001529;
-}
-
-.menu_left :deep(.el-menu-item) {
-  color: rgba(255, 255, 255, 0.7);
-  margin: 4px 8px;
-  border-radius: 6px;
-  transition: all 0.3s ease;
-}
-
-.menu_left :deep(.el-menu-item:hover) {
-  background-color: rgba(24, 144, 255, 0.2) !important;
-  color: #1890ff !important;
-}
-
-.menu_left :deep(.el-menu-item.is-active) {
-  background-color: rgba(24, 144, 255, 0.3) !important;
-  color: #1890ff !important;
-  font-weight: 500;
-}
-
-.menu_left :deep(.el-sub-menu__title) {
-  color: rgba(255, 255, 255, 0.8);
-  margin: 4px 8px;
-  border-radius: 6px;
-  transition: all 0.3s ease;
-}
-
-.menu_left :deep(.el-sub-menu__title:hover) {
-  background-color: rgba(24, 144, 255, 0.2) !important;
-  color: #1890ff !important;
-}
-
-.menu_left :deep(.el-sub-menu.is-opened > .el-sub-menu__title) {
-  background-color: rgba(24, 144, 255, 0.2) !important;
-  color: #1890ff !important;
-}
-
-.menu_left :deep(.el-sub-menu .el-menu-item) {
-  padding-left: 40px !important;
-}
-
-.menu_left :deep(.el-menu-item .el-icon),
-.menu_left :deep(.el-sub-menu__title .el-icon) {
-  color: rgba(255, 255, 255, 0.6);
-  transition: color 0.3s ease;
-}
-
-.menu_left :deep(.el-menu-item:hover .el-icon),
-.menu_left :deep(.el-menu-item.is-active .el-icon),
-.menu_left :deep(.el-sub-menu__title:hover .el-icon) {
-  color: #1890ff !important;
-}
-
 </style>

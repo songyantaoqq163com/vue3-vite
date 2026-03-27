@@ -3,7 +3,7 @@
   <span
     v-for="(item, index) in colorsData1"
     :key="index"
-    class="block_center dis_in_block"
+    class="block_center"
     style="border: 1px solid gray; width: 120px"
     :style="'background:' + item"
   >
@@ -19,7 +19,7 @@
   <div
     v-for="(item, index) in colorNum1"
     :key="index"
-    class="block_center dis_in_block"
+    class="block_center"
     style="border: 1px solid gray; width: 120px"
     :style="'background:' + formatgenerate(item)"
   >
