@@ -23,6 +23,8 @@ import menutree from "./menutree.vue";
 import {useDataStore} from '../store/store'
 import { useI18n } from 'vue-i18n'
 import { computed } from 'vue'
+import bus from '../../js/bus'
+
 
 const {Proxy}=getCurrentInstance()
 const store=useDataStore()
@@ -30,8 +32,8 @@ const { t } = useI18n()
 const menu_data =  computed(()=>[
   {
     id:'0',
-    name:t('asides.asideIndex'),
-    url:'/home'
+    name:'首页',
+    url:'/work/index'
   },
   {
     id: "1",
@@ -90,6 +92,10 @@ const menu_data =  computed(()=>[
         id:'4-1',
         name:'随机生成',
         url:'/js/stochastic'
+      },{
+        id:'4-2',
+        name:'日历',
+        url:'/home'
       }
     ]
   },{
@@ -115,6 +121,9 @@ const menu_data =  computed(()=>[
   }
 ]);
 const defaultValue=ref('0')
+console.log(2,menu_data.value)
+bus.emit('menu_emit',menu_data.value)
+
 
 const fetchData=async()=>{
    store.increment(menu_data.value);

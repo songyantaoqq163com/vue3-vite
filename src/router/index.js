@@ -7,10 +7,19 @@ import 'nprogress/nprogress.css'
 const routes = [
     {path: '/', redirect: '/home'},
     {
+        path:'/work',
+        component:()=>import('../components/Framework/work1.vue'),
+        children:[{
+            path:'index',
+            name:'index',
+            component:()=>import('../components/index.vue')
+        }]
+    },
+    {
         path: '/home',
         name: 'HelloWorld',
         component: () => import('../components/HelloWorld.vue'),
-        meta: {title: '首页'}
+        meta: {title: '首页'},
     },{
         path:'/rests_tabs',
         name:'rests_tabs',
