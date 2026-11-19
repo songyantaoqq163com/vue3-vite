@@ -58,7 +58,12 @@ const menu_data =  computed(()=>[
       {
         id: "2-1",
         name: "样式布局1",
-        url: "/vue3_cssStyle",
+        url: "/css/vue3_cssStyle",
+      },
+       {
+        id: "2-2",
+        name: "displaygrid布局",
+        url: "/css/css_displayGrid",
       }
     ],
   },
