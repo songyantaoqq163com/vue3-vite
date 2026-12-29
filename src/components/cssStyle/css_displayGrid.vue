@@ -1,7 +1,7 @@
 <template>
     <div class="grid-demo">
-        <div class="grid-item">1</div>
-        <div class="grid-item">2</div>
+        <div class="grid-item metric-card">1</div>
+        <div class="grid-item metric-top">2</div>
         <div class="grid-item">3</div>
         <div class="grid-item">4</div>
     </div>
@@ -41,7 +41,32 @@
     color: #fff;
     font-weight: bold;
 }
-
+.metric-card{
+    position:relative;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.metric-top{
+    position:relative;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.metric-card::before   {
+     background: #8c2125; 
+     content:"";
+     position:absolute;
+     left: 0;top:0;
+     height:8px;
+     width:-webkit-fill-available;
+}
+.metric-top::before{
+    content:"";
+    position:absolute;
+    height:-webkit-fill-available;
+    width:8px;
+    top:0;bottom:0;left:0;right:0;
+    background:#d5ff06
+}
 .section_grid {
     display: grid;
     gap: 6px;
